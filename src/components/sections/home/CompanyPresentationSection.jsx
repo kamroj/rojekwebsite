@@ -15,7 +15,7 @@ const CompanyPresentationSection = () => {
   const [mediaConsent, setMediaConsent] = useState(false);
   const sectionRef = useRef(null);
 
-  const vimeoVideoId = '1185088641';
+  const vimeoVideoId = '1251602841';
   const thumbnailUrl = '/images/logo.png';
 
   useEffect(() => {
