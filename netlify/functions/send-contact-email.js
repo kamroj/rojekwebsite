@@ -113,7 +113,7 @@ const sendViaResend = async ({ apiKey, from, to, subject, text, replyTo }) => {
   return res.json().catch(() => ({}));
 };
 
-exports.handler = async (event) => {
+export const handler = async (event) => {
   const corsHeaders = getCorsHeaders();
 
   if (event.httpMethod === 'OPTIONS') {

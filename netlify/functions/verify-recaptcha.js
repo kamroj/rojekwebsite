@@ -1,6 +1,6 @@
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || '*';
 
-exports.handler = async (event) => {
+export const handler = async (event) => {
   const corsHeaders = {
     'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
     'Access-Control-Allow-Headers': 'Content-Type',

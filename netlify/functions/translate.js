@@ -229,7 +229,7 @@ const translateWithOpenAI = async (text) => {
   return parsed
 }
 
-exports.handler = async (event) => {
+export const handler = async (event) => {
   const requestOrigin = event?.headers?.origin || event?.headers?.Origin || ''
   const corsHeaders = getCorsHeaders(requestOrigin)
   const requestSecret =
